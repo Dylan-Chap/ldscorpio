@@ -162,12 +162,12 @@ section.schedule h2 {
     text-align: center;
 }
 
-section.banner {
+.banner {
     text-align: center;
     position: relative;
 }
 
-section.banner img {
+.banner img {
     max-width: 350px;
     height: auto;
 }
@@ -280,6 +280,11 @@ section.banner img {
     margin: 0 auto;
     padding: 10px;
     cursor: pointer;
+}
+
+.form_container iframe {
+    width: 100%;
+    border: none;
 }
 
 @media (max-width: 768px) {
