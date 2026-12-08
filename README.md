@@ -53,3 +53,37 @@ Site en ligne : https://ldscorpio.onrender.com/
 - Make : Automatisation qui envoie chaque réponse du formulaire Tally par e-mail.
 - Twitch : Lecteur du live intégré (chargé après acceptation des cookies).
 - Youtube : Vidéos tutoriels intégrées (chargées après acceptation des cookies).
+
+## Installation
+
+### Prérequis
+
+- Python 3
+- Git
+
+### Étapes
+
+1. Cloner le projet :
+```bash
+git clone https://github.com/Dylan-Chap/ldscorpio.git
+cd ldscorpio
+```
+
+2. Créer et activer l'environnement virtuel :
+```bash
+python -m venv venv
+source venv/Scripts/activate
+```
+(Sur Mac ou Linux : `source venv/bin/activate`)
+
+3. Installer les dépendances :
+```bash
+pip install -r requirements.txt
+```
+
+4. Lancer le site :
+```bash
+python app.py
+```
+
+5. Ouvrir le site dans le navigateur : http://127.0.0.1:5000
