@@ -36,11 +36,13 @@ function loadVideos() {
 }
 
 function loadTwitch () {
-    if (!document.getElementById("twitch-embed")) return;
-    if (document.getElementById("twitch-embed").children.length > 0) return;
+    const twitchEmbed = document.getElementById("twitch-embed");
+    if (!twitchEmbed) return;
+    if (twitchEmbed.querySelector("iframe")) return;
     const script = document.createElement("script");
     script.src = "https://player.twitch.tv/js/embed/v1.js";
     script.onload = function () {
+        twitchEmbed.textContent = "";
         new Twitch.Player("twitch-embed", {
             channel: "ldscorpio",
             width: "100%",

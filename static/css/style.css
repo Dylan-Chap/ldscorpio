@@ -290,6 +290,14 @@ section.schedule h2 {
 #twitch-embed {
     width: 100%;
     min-height: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#twitch-embed p {
+    text-align: center;
+    padding: 20px;
 }
 
 @media (max-width: 768px) {
