@@ -117,3 +117,9 @@ pytest
 - `requirements.txt` : liste des bibliothèques à installer
 - `.pre-commit-config.yaml` : configuration des vérifications avant chaque commit
 - `.gitignore` : fichiers que Git ne doit pas suivre (venv, cache…)
+
+## Auteur
+
+**LDScorpio** : projet réalisé dans le cadre de la formation Développeur Web et Web Mobile (DWWM) à l'école Beauvoir.
+
+Contact : ldscorpio.contact@gmail.com
