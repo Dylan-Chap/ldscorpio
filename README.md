@@ -19,3 +19,37 @@ Site en ligne : https://ldscorpio.onrender.com/
 - Accès aux mentions légales, avec un lien pour la page YouTube de l'auteur des vidéos provisoirs : Arensky.
 - Accès à la page de politique de confidentialité.
 - Affichage adapté aux téléphones (site responsive).
+
+## Technologies
+
+### Langages
+
+- Python : Logique côté serveur avec Flask.
+- JavaScript : Interactivité (carrousel, bouton retour en haut, gestion des cookies, lecteur Twitch).
+- HTML : Structure des pages.
+- CSS : Mise en forme et affichage responsive.
+
+### Framework
+
+- Flask : Gestion des routes et du serveur web.
+- Jinja2 : Moteur de templates (héritage avec base.html pour éviter de répéter le code).
+
+### Outils
+
+- Git : Gestion des versions et des branches.
+- GitHub : Hébergement du code en ligne et lien avec Render.
+- Git Bash : Terminal pour les commandes Git et Shell sous Windows.
+- Venv : Environnement virtuel pour isoler les dépendances du projet.
+- Pytest : Tests automatisés des routes du site.
+- Pre-commit : Vérifications automatiques avant chaque commit.
+    - black : Mise en forme automatique du code Python.
+    - flake8 : Détection des erreurs et du non-respect des règles de style.
+- VS Code : Éditeur de code.
+
+### Services
+
+- Render : Hébergement du site en ligne, avec déploiement automatique à chaque push sur main.
+- Tally : Formulaire de contact intégré au site (iframe).
+- Make : Automatisation qui envoie chaque réponse du formulaire Tally par e-mail.
+- Twitch : Lecteur du live intégré (chargé après acceptation des cookies).
+- Youtube : Vidéos tutoriels intégrées (chargées après acceptation des cookies).
