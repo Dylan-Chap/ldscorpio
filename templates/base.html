@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/logo-ldscorpio.svg') }}">
     <title>LDScorpio - {% block title %}{% endblock %}</title>
     <meta name="description" content="{% block description %}{% endblock %}">
 </head>
 
 <body>
     <header>
-        <img class="logo" src="{{ url_for('static', filename='img/logo-ldscorpio.svg') }}" alt="Logo de LDScorpio">
+        <img class="logo" src="{{ url_for('static', filename='img/logo-ldscorpio.svg') }}" alt="Logo de LDScorpio" width="200" height="135">
         <nav>
             <ul>
                 <li><a class="button" href="{{ url_for('index') }}">Accueil</a></li>
