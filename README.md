@@ -101,3 +101,19 @@ Pour lancer les tests :
 ```bash
 pytest
 ```
+
+## Structure
+
+- `app.py` : application Flask principale (définit les routes et lance le serveur)
+- `templates/` : pages HTML assemblées par Jinja2 avant d'être envoyées
+  - `base.html` : modèle commun (header, footer, cookies)
+  - `index.html`, `ck3_tutorial.html`, `legal_notice.html`, `privacy.html` : les pages du site
+- `static/` : fichiers statiques envoyés tels quels au navigateur
+  - `css/` : feuille de style
+  - `font/` : polices MedievalSharp et Lato
+  - `img/` : images et icônes
+  - `js/` : scripts (carrousel, cookies, retour en haut, année)
+- `test_app.py` : tests automatisés des pages avec pytest
+- `requirements.txt` : liste des bibliothèques à installer
+- `.pre-commit-config.yaml` : configuration des vérifications avant chaque commit
+- `.gitignore` : fichiers que Git ne doit pas suivre (venv, cache…)
