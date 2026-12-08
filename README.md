@@ -87,3 +87,17 @@ python app.py
 ```
 
 5. Ouvrir le site dans le navigateur : http://127.0.0.1:5000
+
+## Tests
+
+Les tests sont écrits avec pytest dans le fichier `test_app.py`. Ils vérifient que chaque page du site répond correctement (code 200) :
+
+- `/` : page d'accueil
+- `/ck3_tutorial` : page des tutos Crusader Kings 3
+- `/legal_notice` : mentions légales
+- `/privacy` : politique de confidentialité
+
+Pour lancer les tests :
+```bash
+pytest
+```
