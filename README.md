@@ -90,12 +90,19 @@ python app.py
 
 ## Tests
 
-Les tests sont écrits avec pytest dans le fichier `test_app.py`. Ils vérifient que chaque page du site répond correctement (code 200) :
+Les tests sont écrits avec pytest dans le fichier `test_app.py`.
 
+Chaque page du site répond correctement (code 200) :
 - `/` : page d'accueil
 - `/ck3_tutorial` : page des tutos Crusader Kings 3
 - `/legal_notice` : mentions légales
 - `/privacy` : politique de confidentialité
+
+Autres vérifications :
+- `/non_existent_page` : une page qui n'existe pas renvoie bien une erreur 404
+- `/` : le texte de présentation s'affiche sur la page d'accueil
+- `/static/css/style.css` : le fichier CSS est bien servi par Flask
+- `/static/js/cookies.js` : le script des cookies est bien servi par Flask
 
 Pour lancer les tests :
 ```bash
